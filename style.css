@@ -1,0 +1,39 @@
+        ul{
+            margin-left: 80%;
+        }
+        a{
+            color: aliceblue;
+        }
+        
+        ul li a{
+            color: #fbf6f6;
+        }
+        img{
+            width: 500px;
+            height: 350px;
+           
+            
+        }
+button{
+    border-radius: 15px;
+}
+
+
+.card-img-top{
+    align-items: center;
+    width: 60%;
+    height: 70px;
+    border-radius: 50%;
+}
+
+
+.card{
+    box-shadow: 5px 5px 3px rgb(179, 152, 152);
+border-radius: 9px;
+}
+
+.col-3{
+    text-align: center;
+    align-items: center;
+
+}
